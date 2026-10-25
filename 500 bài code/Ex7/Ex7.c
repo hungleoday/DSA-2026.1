@@ -10,9 +10,9 @@ int main(){
    scanf("%d",&target);
    int max = 0;
     int end = -1;
-    for (int i = 0; i < n; i++) {
+    for(int i = 0; i < n; i++) {
         int sum = 0;
-        for (int j = i; j < n; j++) {
+        for(int j = i; j < n; j++) {
             sum += a[j];
             if (sum == target) {
                 if (j - i + 1 > max) {
@@ -22,9 +22,9 @@ int main(){
             }
         }
     }
-    if (end != -1) {
+    if(end != -1) {
         printf("The longest subarray with sum %d is: ", target);
-        for (int i = end - max + 1; i <= end; i++) {
+        for (int i=end - max + 1;i <= end;i++) {
             printf("%d ", a[i]);
         }
     }
